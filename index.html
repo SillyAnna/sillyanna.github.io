@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anna Mendoza</title>
+  <meta name="description" content="Anna's personal page: about me, what I'm listening to, my favorite songs and my favorite games.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- Home -->
+    <section id="top" class="home" aria-label="About Anna">
+      <div class="wide home-grid">
+        <header class="identity panel">
+          <div class="avatar">
+            <img src="assets/profile.jpg" alt="Anna's profile picture" width="128" height="128">
+            <span id="discord-status" class="dot offline" title="Offline on Discord"></span>
+          </div>
+          <h1>Anna Mendoza</h1>
+          <ul class="badges">
+            <li>
+              <svg class="flag" viewBox="0 0 20 12" aria-hidden="true"><rect width="20" height="12" fill="#ec1c8c"/><g fill="none" stroke="#fff" stroke-width="1.3"><circle cx="10" cy="4.6" r="2.6"/><path d="M10 7.2v4M8.2 9.4h3.6"/></g></svg>
+              Girl
+            </li>
+            <li>
+              <svg class="flag" viewBox="0 0 20 12" aria-hidden="true"><rect width="20" height="12" fill="#5bcefa"/><rect y="2.4" width="20" height="7.2" fill="#f5a9b8"/><rect y="4.8" width="20" height="2.4" fill="#fff"/></svg>
+              Trans
+            </li>
+            <li>
+              <svg class="flag" viewBox="0 0 20 12" aria-hidden="true"><rect width="20" height="12" fill="#d52d00"/><rect y="2.4" width="20" height="2.4" fill="#ff9a56"/><rect y="4.8" width="20" height="2.4" fill="#fff"/><rect y="7.2" width="20" height="2.4" fill="#d362a4"/><rect y="9.6" width="20" height="2.4" fill="#a30262"/></svg>
+              Lesbian
+            </li>
+          </ul>
+          <ul class="socials">
+            <li><a href="https://www.roblox.com/users/3838965871/profile" target="_blank" rel="noopener">Roblox</a></li>
+            <li><a href="https://open.spotify.com/user/s1y2bdypk79eb6emd0ymtxrmc" target="_blank" rel="noopener">Spotify</a></li>
+            <li><a href="https://www.youtube.com/@CuteTFemme" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.tiktok.com/@cutvessels" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </header>
+
+        <div class="home-main">
+          <div class="now">
+            <div id="activity" class="activity">
+              <img id="act-icon" src="" alt="" width="48" height="48" hidden>
+              <div>
+                <b id="act-title">Checking Discord</b>
+                <small id="act-sub"></small>
+              </div>
+            </div>
+            <p id="local-time" class="local-time"></p>
+          </div>
+
+          <section class="about panel" aria-labelledby="about-title">
+            <h2 id="about-title">About me</h2>
+            <p>Hi, I'm 20 and I'm the only girl of my kind. I like coding stuff, playing games, spending money to look pretty, and I have a huge obsession with music.</p>
+            <p id="quote" class="quote"></p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Music -->
+    <section id="music" class="wide page-section" aria-label="Music">
+      <div class="dash">
+        <section id="np" class="panel hero" aria-label="Now playing">
+          <img id="np-art" class="hero-art" src="assets/spotify.png" alt="" width="208" height="208">
+          <div>
+            <p id="np-status" class="np-status">Loading</p>
+            <h3><a id="np-link" href="https://open.spotify.com/user/s1y2bdypk79eb6emd0ymtxrmc" target="_blank" rel="noopener">Checking Spotify</a></h3>
+            <p id="np-artist" class="sub"></p>
+            <div id="wave" class="wave" aria-hidden="true"></div>
+            <div class="hero-foot">
+              <span id="np-time" class="time"></span>
+              <a id="np-open" class="btn" href="https://open.spotify.com/user/s1y2bdypk79eb6emd0ymtxrmc" target="_blank" rel="noopener">Open in Spotify</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel player" aria-labelledby="fav-title">
+          <div class="panel-head">
+            <h3 id="fav-title">My favorite songs</h3>
+            <span id="fav-count" class="time"></span>
+          </div>
+          <div class="player-grid">
+            <div class="deck">
+              <img id="pl-art" class="deck-art" src="assets/spotify.png" alt="" width="240" height="240">
+              <b id="pl-title" class="deck-title">Pick a song</b>
+              <span id="pl-artist" class="deck-artist">From my all time favourites</span>
+              <div class="deck-controls">
+                <button id="pl-prev" class="icon-btn" type="button" aria-label="Previous song">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>
+                </button>
+                <button id="pl-play" class="icon-btn play" type="button" aria-label="Play">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path class="i-play" d="M7 4v16l13-8z"/><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+                </button>
+                <button id="pl-next" class="icon-btn" type="button" aria-label="Next song">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>
+                </button>
+                <button id="pl-shuffle" class="icon-btn" type="button" aria-label="Shuffle" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+                </button>
+              </div>
+              <div class="deck-embed"><div id="pl-embed"></div></div>
+              <p class="deck-note">Full songs when you're logged in to Spotify, 30-second previews otherwise</p>
+            </div>
+            <ol id="pl-list" class="tracks pl-list"><li class="msg">Loading</li></ol>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="recent-title">
+          <h3 id="recent-title">Recently played</h3>
+          <ul id="recent" class="stream"><li class="msg">Loading</li></ul>
+        </section>
+
+        <section class="panel" aria-labelledby="top-title">
+          <div class="panel-head">
+            <h3 id="top-title">Top tracks</h3>
+            <div class="seg" role="group" aria-label="Time range">
+              <button type="button" data-range="short_term" aria-pressed="true">4 weeks</button>
+              <button type="button" data-range="medium_term" aria-pressed="false">6 months</button>
+              <button type="button" data-range="long_term" aria-pressed="false">All time</button>
+            </div>
+          </div>
+          <ol id="top-tracks" class="tracks"><li class="msg">Loading</li></ol>
+        </section>
+
+        <section class="panel artists-panel" aria-labelledby="artists-title">
+          <div class="panel-head">
+            <h3 id="artists-title">Top artists</h3>
+            <span id="artists-range" class="time">Last 4 weeks</span>
+          </div>
+          <ul id="top-artists" class="artists"><li class="msg">Loading</li></ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- Games -->
+    <section id="games" class="wide page-section" aria-labelledby="games-title">
+      <div class="panel">
+        <h3 id="games-title">Favorite Games</h3>
+        <ul id="game-grid" class="grid"></ul>
+        <p id="games-empty" class="empty" hidden>Picking my favorites, check back soon</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="music.js"></script>
+  <script src="games.js"></script>
+</body>
+</html>
