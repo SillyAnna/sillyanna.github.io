@@ -104,10 +104,12 @@ p { margin: 0 0 0.75rem; max-width: 44rem; }
 .empty { color: var(--muted); margin: 0; }
 
 /* Music dashboard */
-.dash { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; align-items: start; }
+/* Boxes side by side get the same height */
+.dash { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .panel, .now { -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
 .panel { background: var(--raise); border: 1px solid var(--line); border-radius: 0.75rem; padding: 1.25rem; }
-.panel-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
+/* Same header height with or without the range buttons, so rows line up across boxes */
+.panel-head { min-height: 2.75rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
 .panel-head h3 { margin: 0; }
 
 .hero {

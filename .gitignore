@@ -1,0 +1,6 @@
+# Spotify keys for local testing: never commit these
+.env*
+# Local test server
+dev.mjs
+# One-time script for a new Spotify token
+get-token.mjs
